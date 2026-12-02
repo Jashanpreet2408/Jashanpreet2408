@@ -25,5 +25,5 @@ I work on enterprise incident management and infrastructure reliability—buildi
 
 ### Connect
 
-* **LinkedIn:** [linkedin.com/in/https://www.linkedin.com/in/jashan-preet-singh-707b3034a?utm_source=share_viayour-handleutm_content=profileyour-handleutm_medium=member_android](https://linkedin.com/in/https://www.linkedin.com/in/jashan-preet-singh-707b3034a?utm_source=share_viayour-handleutm_content=profileyour-handleutm_medium=member_android)
+* **LinkedIn:** [linkedin.com/in/jashan-preet-singh-767b303a4](https://www.linkedin.com/in/jashan-preet-singh-767b303a4)
 * **Email:** jashanpreet2408@gmail.com
